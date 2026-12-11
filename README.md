@@ -1,22 +1,12 @@
-# GDQP&AN English – Học và ôn luyện
-
-Ứng dụng web học và ôn từ vựng tiếng Anh GDQP&AN. Ứng dụng chạy trực tiếp trên trình duyệt, không cần máy chủ hay cơ sở dữ liệu.
+# GDQP&AN English Learning App
 
 ## Đưa ứng dụng lên GitHub Pages
+1. Giải nén gói ZIP.
+2. Tạo repository GitHub mới, ví dụ `gdqp-an-english`.
+3. Upload 3 tệp trong thư mục `GDQPAN10_GITHUB` lên thư mục gốc repository.
+4. Vào **Settings → Pages**.
+5. Chọn **Deploy from a branch**, Branch `main`, Folder `/(root)`, nhấn **Save**.
+6. Chờ GitHub Pages triển khai và mở địa chỉ được cung cấp.
 
-1. Tạo một repository mới trên GitHub (ví dụ: `gdqp-an-english`).
-2. Chọn **Public** (hoặc cấu hình Pages phù hợp nếu dùng repository riêng tư).
-3. Giải nén gói này trên máy tính.
-4. Trong repository, chọn **Add file → Upload files**.
-5. Tải lên `index.html`, `README.md` và `.nojekyll` ở thư mục gốc repository (không tải cả thư mục lồng bên trong).
-6. Nhấn **Commit changes**.
-7. Mở **Settings → Pages**.
-8. Trong **Build and deployment**, chọn **Deploy from a branch**.
-9. Chọn branch `main`, folder `/(root)`, rồi nhấn **Save**.
-10. Chờ GitHub triển khai. Đường dẫn ứng dụng sẽ có dạng `https://TEN-TK.github.io/TEN-REPOSITORY/`.
-
-## Lưu ý
-
-- Đây là ứng dụng tĩnh, không cần cài đặt package hoặc chạy build.
-- Tiến độ học được lưu trong bộ nhớ trình duyệt của thiết bị hiện tại (local storage). Tiến độ không tự đồng bộ giữa các thiết bị hoặc trình duyệt.
-- Khi cập nhật ứng dụng, tải `index.html` mới lên repository và ghi đè file cũ.
+## Phát âm
+Nút **🔊 Phát âm** sử dụng giọng đọc tiếng Anh có sẵn trong trình duyệt/hệ điều hành (Web Speech API), ưu tiên English (United States), sau đó dùng giọng English khác nếu không có. Hãy mở bằng Chrome hoặc Edge mới nhất. Nếu không nghe thấy, kiểm tra âm lượng và cài đặt giọng đọc tiếng Anh của thiết bị.
